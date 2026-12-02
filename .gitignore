@@ -1,0 +1,15 @@
+# сборка
+app/
+dist/
+build/
+*.spec
+__pycache__/
+*.pyc
+
+# большие исходники и архивы для раздачи (идут в Releases)
+*.MOV
+*.mov
+*.mp4
+*.rar
+*.zip
+*.lnk
